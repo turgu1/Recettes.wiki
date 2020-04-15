@@ -35,6 +35,6 @@
 * [Sauce rouge à salade](https://github.com/turgu1/Recettes/blob/master/Sauce%20rouge%20a%20salade.md)
 * [Sucre à la crème au micro-onde](https://github.com/turgu1/Recettes/blob/master/Sucre%20a%20la%20creme%20au%20micro-ondes.md)
 * [Tarte au sirop d'érable](https://github.com/turgu1/Recettes/blob/master/Tarte%20au%20sirop%20d'erable.md)
-* [Tartre au sucre](https://github.com/turgu1/Recettes/blob/master/Liste%202/Tarte%20au%20sucre.md)
+* [Tarte au sucre](https://github.com/turgu1/Recettes/blob/master/Liste%202/Tarte%20au%20sucre.md)
 * [Trempette à l'érable](https://github.com/turgu1/Recettes/blob/master/Trempette%20a%20l'erable.md)
 * [Vinaigrette pour salade de choux](https://github.com/turgu1/Recettes/blob/master/Vinaigrette.md)
