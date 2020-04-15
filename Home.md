@@ -37,4 +37,4 @@
 * [Tarte au sirop d'érable](https://github.com/turgu1/Recettes/blob/master/Tarte%20au%20sirop%20d'erable.md)
 * [Tartre au sucre](https://github.com/turgu1/Recettes/blob/master/Liste%202/Tarte%20au%20sucre.md)
 * [Trempette à l'érable](https://github.com/turgu1/Recettes/blob/master/Trempette%20a%20l'erable.md)
-* [Vinaigrette](https://github.com/turgu1/Recettes/blob/master/Vinaigrette.md)
+* [Vinaigrette pour salade de choux](https://github.com/turgu1/Recettes/blob/master/Vinaigrette.md)
