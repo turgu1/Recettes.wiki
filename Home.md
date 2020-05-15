@@ -28,6 +28,7 @@
 * [Gâteau aux carottes](https://github.com/turgu1/Recettes/blob/master/Liste%202/Gateau%20aux%20carottes.md)
 * [Gâteau blanc](https://github.com/turgu1/Recettes/blob/master/Liste%202/Gateau%20blanc.md)
 * [Gâteau Crunchy](https://github.com/turgu1/Recettes/blob/master/Gateau%20Crunchy.md)
+* [Jambon Ricardo](https://github.com/turgu1/Recettes/blob/master/Jambob%20Ricardo.md)
 * [Ketchup aux fruits](https://github.com/turgu1/Recettes/blob/master/Liste%203/Ketchup%20au%20fruits.md)
 * [Ketchup aux tomates](https://github.com/turgu1/Recettes/blob/master/Liste%203/Ketchup%20au%20tomates.md)
 * [Macarons](https://github.com/turgu1/Recettes/blob/master/Liste%203/Macarons.md)
