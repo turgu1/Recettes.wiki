@@ -49,6 +49,7 @@
 * [Pouding chômeur](https://github.com/turgu1/Recettes/blob/master/Liste%203/Pouding%20chomeur.md)
 * [Salade aux patates](https://github.com/turgu1/Recettes/blob/master/Liste%203/Salade%20aux%20patates.md)
 * [Salsa](https://github.com/turgu1/Recettes/blob/master/Salsa.md)
+* [Sauce à Spare Ribs](https://github.com/turgu1/Recettes/blob/master/Sauce%20%C3%A0%20Spare%20ribs.md)
 * [Sauce Barbecue](https://github.com/turgu1/Recettes/blob/master/Sauce%20Barbecue.md)
 * [Sauce pour brochettes au porc ou au poulet](https://github.com/turgu1/Recettes/blob/master/Liste%202/Sauce%20brochettes%20porc%20ou%20poulet.md)
 * [Sauce rouge à salade](https://github.com/turgu1/Recettes/blob/master/Sauce%20rouge%20a%20salade.md)
