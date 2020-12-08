@@ -21,6 +21,7 @@
 * [Galettes à la mélasse](https://github.com/turgu1/Recettes/blob/master/Liste%202/Galettes%20melasse.md)
 * [Galettes au gruau](https://github.com/turgu1/Recettes/blob/master/Liste%202/Galettes%20au%20gruau.md)
 * [Galettes au sirop d'érable](https://github.com/turgu1/Recettes/blob/master/Liste%203/Galettes%20sirop%20d'erable.md)
+* [Gâteau au chocolat (Louise)](https://github.com/turgu1/Recettes/blob/master/Liste%203/Gateau%20Chocolat%20Louise.md)
 * [Gâteau au lait bouilli](https://github.com/turgu1/Recettes/blob/master/Gateau%20au%20lait%20bouilli.md)
 * [Gâteau au gruau](https://github.com/turgu1/Recettes/blob/master/Liste%202/Gateau%20gruau.md)
 * [Gâteau au sirop d'érable # 1](https://github.com/turgu1/Recettes/blob/master/Liste%203/Gateau%20sirop%20d'erable%201.md)
