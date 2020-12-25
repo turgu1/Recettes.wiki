@@ -17,6 +17,7 @@
 * [Fondants au chocolat](https://github.com/turgu1/Recettes/blob/master/Liste%202/Fondant%20au%20chocolat.md)
 * [Fudge magique](https://github.com/turgu1/Recettes/blob/master/Liste%202/Fudge%20magique.md)
 * [Fudge au micro-onde](https://github.com/turgu1/Recettes/blob/master/Liste%202/Fudge%20micro-ondes.md)
+* [Fudge au S'mores](https://github.com/turgu1/Recettes/blob/master/Liste%203/Fudge%20au%20smores.md)
 * [Galettes à la crème](https://github.com/turgu1/Recettes/blob/master/Liste%202/Galettes%20a%20la%20creme.md)
 * [Galettes à la mélasse](https://github.com/turgu1/Recettes/blob/master/Liste%202/Galettes%20melasse.md)
 * [Galettes au gruau](https://github.com/turgu1/Recettes/blob/master/Liste%202/Galettes%20au%20gruau.md)
