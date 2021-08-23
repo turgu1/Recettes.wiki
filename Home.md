@@ -45,6 +45,7 @@
 * [Pannure de poulet](https://github.com/turgu1/Recettes/blob/master/Liste%203/Pannure%20de%20poulet.md)
 * [Pâte à chou](https://github.com/turgu1/Recettes/blob/master/Pate%20a%20Chou.md)
 * [Pâté à la dinde ou au poulet](https://github.com/turgu1/Recettes/blob/master/Liste%203/Pate%20a%20la%20dinde%20ou%20au%20poulet.md)
+* [Pâté Mexicain](https://github.com/turgu1/Recettes/blob/master/Liste%203/Pate%20Mexicain.md)
 * [Petits cornets - Recette # 1](https://github.com/turgu1/Recettes/blob/master/Petits%20cornets%20Recette%201.md)
 * [Petits cornets - Recette # 2](https://github.com/turgu1/Recettes/blob/master/Petits%20cornets%20Recette%202.md)
 * [Petits pains](https://github.com/turgu1/Recettes/blob/master/Liste%203/Petits%20pains.md)
