@@ -2,6 +2,7 @@
 
 * [Beignes](https://github.com/turgu1/Recettes/blob/master/Liste%202/Beignes.md)
 * [Betteraves](https://github.com/turgu1/Recettes/blob/master/Liste%202/Betteraves.md)
+* [Biscuits à l'avoine et aux dattes](https://github.com/turgu1/Recettes/blob/master/Liste%203/Biscuits%20a%20l'avoine%20et%20dattes.md)
 * [Biscuits boules de neige](https://github.com/turgu1/Recettes/blob/master/Liste%202/Biscuits%20boule%20de%20neige.md)
 * [Biscuits au frigidaire](https://github.com/turgu1/Recettes/blob/master/Liste%202/Biscuits%20frigidaire.md)
 * [Brioches](https://github.com/turgu1/Recettes/blob/master/Liste%202/Brioches.md)
